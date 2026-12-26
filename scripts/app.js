@@ -4153,7 +4153,7 @@ async function checkForUpdates() {
       // If no update found after 3 seconds, notify user
       setTimeout(() => {
         if (!reg.installing && !reg.waiting) {
-          showToast('You have the latest version (v83)');
+          showToast('You have the latest version (v84)');
         }
       }, 3000);
     } else {
