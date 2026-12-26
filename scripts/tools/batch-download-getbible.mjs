@@ -18,7 +18,6 @@ const TRANSLATIONS = [
   { id: 'japkougo', outDir: 'jpn-kougo', name: 'Japanese Kougo-yaku', direction: 'LTR' },
   { id: 'almeida', outDir: 'por-almeida', name: 'Portuguese Almeida', direction: 'LTR' },
   { id: 'synodal', outDir: 'rus-synodal', name: 'Russian Synodal', direction: 'LTR' },
-  { id: 'swahili', outDir: 'swa-swahili', name: 'Swahili', direction: 'LTR' },
 ];
 
 const BASE_URL = 'https://api.getbible.net/v2';
